@@ -7,9 +7,9 @@ No GitHub account is required. Open a version folder, click the `.exe`, then **D
 ## Latest: 2.0.17
 
 **[Download STO - BY FLOURISH Setup 2.0.17.exe](./2.0.17/STO%20-%20BY%20FLOURISH%20Setup%202.0.17.exe)**  
-**[What’s new in 2.0.17](./2.0.17/RELEASE_NOTES.md)** — Items button on each order, comment and description limits on Spire import are fixed, and Time Admin has Billing and Payroll filters.
+**[What’s new in 2.0.17](./2.0.17/RELEASE_NOTES.md)** — Items button on each order, comment and description limits on Spire import are fixed, Time Admin has Billing and Payroll filters, and nearest rounding keeps any worked time at least one configured interval.
 
-SHA256: `d8719f6a2f42b2b0e61e2ecc9b435928c2bc3627f165dfa46451a5b716d4951b`
+SHA256: `9ae25d4ed46ad00500c2d3642d733f58b0573d158b9b3ab8fb96de3d56f371ab`
 
 Direct file (starts the download):  
 https://github.com/dhruval-flourish/sto-releases/raw/main/2.0.17/STO%20-%20BY%20FLOURISH%20Setup%202.0.17.exe
