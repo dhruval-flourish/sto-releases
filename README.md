@@ -4,20 +4,21 @@ Public downloads only. Source code stays in a private repo.
 
 No GitHub account is required. Open a version folder, click the `.exe`, then **Download raw file**.
 
-## Latest: 2.0.16
+## Latest: 2.0.17
 
-**[Download STO - BY FLOURISH Setup 2.0.16.exe](./2.0.16/STO%20-%20BY%20FLOURISH%20Setup%202.0.16.exe)**  
-**[What’s new in 2.0.16](./2.0.16/RELEASE_NOTES.md)** — Shared payroll rules saving is fixed, and billing code mapping and holiday selection in Payroll are improved.
+**[Download STO - BY FLOURISH Setup 2.0.17.exe](./2.0.17/STO%20-%20BY%20FLOURISH%20Setup%202.0.17.exe)**  
+**[What’s new in 2.0.17](./2.0.17/RELEASE_NOTES.md)** — Items button on each order, comment and description limits on Spire import are fixed, and Time Admin has Billing and Payroll filters.
 
-SHA256: `aa9e8adec8cece70d1ad71c1aacef55a3c72bb8a68fbd86c2d11c4dfd9185c1a`
+SHA256: `d8719f6a2f42b2b0e61e2ecc9b435928c2bc3627f165dfa46451a5b716d4951b`
 
 Direct file (starts the download):  
-https://github.com/dhruval-flourish/sto-releases/raw/main/2.0.16/STO%20-%20BY%20FLOURISH%20Setup%202.0.16.exe
+https://github.com/dhruval-flourish/sto-releases/raw/main/2.0.17/STO%20-%20BY%20FLOURISH%20Setup%202.0.17.exe
 
 ## All versions
 
 | Version | What’s new | Installer | SHA256 |
 | --- | --- | --- | --- |
+| 2.0.17 | [Release notes](./2.0.17/RELEASE_NOTES.md) | [Download](./2.0.17/STO%20-%20BY%20FLOURISH%20Setup%202.0.17.exe) | [checksum](./2.0.17/SHA256.txt) |
 | 2.0.16 | [Release notes](./2.0.16/RELEASE_NOTES.md) | [Download](./2.0.16/STO%20-%20BY%20FLOURISH%20Setup%202.0.16.exe) | [checksum](./2.0.16/SHA256.txt) |
 | 2.0.15 | [Release notes](./2.0.15/RELEASE_NOTES.md) | [Download](./2.0.15/STO%20-%20BY%20FLOURISH%20Setup%202.0.15.exe) | [checksum](./2.0.15/SHA256.txt) |
 | 2.0.14 | [Release notes](./2.0.14/RELEASE_NOTES.md) | [Download](./2.0.14/STO%20-%20BY%20FLOURISH%20Setup%202.0.14.exe) | [checksum](./2.0.14/SHA256.txt) |
